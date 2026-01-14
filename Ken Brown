@@ -1,0 +1,12 @@
+START
+    totalHours ← 0
+    day ← 1
+
+    WHILE day ≤ 260
+        INPUT hoursWorked
+        totalHours ← totalHours + hoursWorked
+        day ← day + 1
+    END WHILE
+
+    OUTPUT totalHours
+END
